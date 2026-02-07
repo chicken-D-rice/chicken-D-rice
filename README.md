@@ -1,16 +1,13 @@
-## Hi there 👋
+  ## Hi there 👋
 
-<!--
-**chicken-D-rice/chicken-D-rice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###### I’m a student teaching machines how to think out loud (LLMs), and learning how to keep them alive in the real world.
+---
+I like:
 
-Here are some ideas to get you started:
+- Making LLMs useful, not just impressive
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Turning “cool notebooks” into actual systems
+
+- Debugging things that should work but don’t
+
+- Still learning. Still shipping. Breaking things responsibly.
